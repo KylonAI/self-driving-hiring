@@ -26,6 +26,18 @@ A person decides who gets invited, who is not a fit, and who moves on. Every ema
 - **Interview.** Bookings from your scheduling page land on the interview record. Within about 15 minutes of the note taker publishing the recap, the summary and the agent's first-pass review are attached, next to the interviewer's own scores, which nothing overwrites.
 - **Learn.** Disagreements become calibration cards. Repeated reasons become a proposed rubric version. Approved versions apply from the next review on.
 
+### What it looks like
+
+All names, companies and emails below are made up.
+
+![A hiring Room where each applicant has its own thread, next to the Interviews App list of candidates and stages. The agent has drafted the screening email; a person reviews it and presses Send.](docs/01-room.png)
+
+![A candidate thread with the usage report the candidate sent back and the voice screen result: a short summary, the recording, the transcript and the consent the candidate gave.](docs/02-voice-screen.png)
+
+![An interview record: the recap, the agent's first-pass review as a reading aid, and the interviewer's own scores, which nothing overwrites.](docs/03-interview-record.png)
+
+![A calibration card the interviewer answered, and the proposed rubric version it led to, with the before and after wording and Approve or Not yet for the hiring owner.](docs/04-rubric-proposal.png)
+
 ## Why build it on Kylon
 
 In [Kylon](https://kylon.io/?utm_source=github&utm_medium=referral&utm_campaign=self-driving-hiring) the pieces this needs are already part of the workspace:
