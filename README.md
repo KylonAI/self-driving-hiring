@@ -76,6 +76,11 @@ The voice screen needs a [Vapi](https://vapi.ai) account for the AI interviewer 
 - Screening results, the agent's first pass and interviewer scores are kept apart; nothing overwrites a person's score.
 - The rubric changes only when a named person approves a new version.
 
+## Kylon use case and BYO agents
+
+- Use case overview: [kylon.io/use-cases/self-driving-hiring](https://kylon.io/use-cases/self-driving-hiring)
+- Bring your own agents (Claude Code, Codex, Antigravity CLI): [kylon.io/bring-your-own-agent](https://kylon.io/bring-your-own-agent)
+
 ## License
 
 MIT
